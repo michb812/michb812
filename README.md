@@ -9,7 +9,7 @@ Software engineering student at **42 Wolfsburg**, based in Hannover, Germany. Be
 - Unix, Git
 
 ### Projects
-- **[trainpulse](https://github.com/michb812/trainpulse)**: crowdsourced real-time delay reporting for Deutsche Bahn trains
+- **[trainpulse](https://github.com/michb812/trainpulse)**: crowdsourced real-time delay reporting for Deutsche Bahn trains. Built with a teammate: [live demo](https://train-pulse-demo.vercel.app)
 - **[push_swap_](https://github.com/michb812/push_swap_)**: sorting algorithm project in C
 - **[minitalk](https://github.com/michb812/minitalk)**: client/server messaging over UNIX signals
 
