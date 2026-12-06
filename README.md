@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Mike
 
-<!--
-**michb812/michb812** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineering student at **42 Wolfsburg**, based in Hannover, Germany. Before moving into engineering, I spent about 7 years in digital marketing and media.
 
-Here are some ideas to get you started:
+### What I work with
+- C and C++ (42 curriculum: get_next_line, push_swap, philosophers, minitalk)
+- JavaScript and Python
+- Unix, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- **[trainpulse](https://github.com/michb812/trainpulse)**: crowdsourced real-time delay reporting for Deutsche Bahn trains
+- **[push_swap_](https://github.com/michb812/push_swap_)**: sorting algorithm project in C
+- **[minitalk](https://github.com/michb812/minitalk)**: client/server messaging over UNIX signals
+
+### Languages
+English (native), German (C1), Russian (advanced)
