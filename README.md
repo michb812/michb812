@@ -5,6 +5,7 @@ Software engineering student at **42 Wolfsburg**, based in Hannover, Germany. Be
 ### What I work with
 - C and C++ (42 curriculum: get_next_line, push_swap, philosophers, minitalk)
 - JavaScript and Python
+- SQL (used in my Inception project)
 - Unix, Git
 
 ### Projects
@@ -14,3 +15,6 @@ Software engineering student at **42 Wolfsburg**, based in Hannover, Germany. Be
 
 ### Languages
 English (native), German (C1), Russian (advanced)
+
+### Contact
+[LinkedIn](https://www.linkedin.com/in/mich-bondarenko-459669308/)
