@@ -1,4 +1,4 @@
-## Hi, 
+## Loading...
 
 Software engineering student at **42 Wolfsburg**, based in Hannover, Germany.
 Before engineering I spent about 7 years in digital marketing and media. Now I build in C, C++ and JavaScript.
